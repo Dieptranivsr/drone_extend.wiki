@@ -1,5 +1,6 @@
 Welcome to the drone_extend wiki!
 
+```markdown
 |   Markdown   | Rendered HTML |
 |--------------|---------------|
 |    *Italic*  | *Italic*      | \
@@ -9,3 +10,4 @@ Welcome to the drone_extend wiki!
 |    ```python | ```python       \
 |    .1 + .2   | .1 + .2         \
 |    ```       | ```           |
+```
