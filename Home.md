@@ -9,7 +9,7 @@ Check parameter:
 ```xml
 <param name="sdf_map/obstacles_inflation"     value="0.099" />
 ```
-| Case | Case 1 | Case 2 |
+| Parameter | Case 1 | Case 2 |
 | --- | --- | --- |
 | `sdf_map/obstacles_inflation` | 0.099 | 0.99 |
 | image | <img src="https://user-images.githubusercontent.com/69444682/164759327-8f9e85bd-2439-4f18-9384-54d0ad80efd7.png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164759514-acb6f927-69d0-4ac4-92b3-7a594d534c2f.png" width="500"> |
