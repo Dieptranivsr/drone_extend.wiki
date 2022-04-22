@@ -13,8 +13,7 @@ Check parameter:
 | --- | --- | --- |
 | `sdf_map/obstacles_inflation` | 0.099 | 0.99 |
 | image | <img src="https://user-images.githubusercontent.com/69444682/164759327-8f9e85bd-2439-4f18-9384-54d0ad80efd7.png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164759514-acb6f927-69d0-4ac4-92b3-7a594d534c2f.png" width="500"> |
-| <img src="https://user-images.githubusercontent.com/69444682/164762813-cec1bb1c-6ea8-4cd1-9d32-5278718c977e.
-png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164763011-b8f217fd-de8d-4f4f-bc49-8450561c781c.png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164762857-30486dea-9810-42ac-9f1f-f820c5f0a120.png" width="500"> |
+| <img src="https://user-images.githubusercontent.com/69444682/164762813-cec1bb1c-6ea8-4cd1-9d32-5278718c977e.png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164763011-b8f217fd-de8d-4f4f-bc49-8450561c781c.png" width="500"> | <img src="https://user-images.githubusercontent.com/69444682/164762857-30486dea-9810-42ac-9f1f-f820c5f0a120.png" width="500"> |
 
 ```markdown
 |   Markdown   | Rendered HTML |
