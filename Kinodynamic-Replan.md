@@ -1,0 +1,7 @@
+```mermaid
+graph LR
+  kino_path_finder->search --> plan_data.kino_path = kino_path_finder->getKinoTraj(0.01);
+  path_searching --> bspline;
+  bspline --> bspline_opt;
+  traj_server --> geometric_controller;
+```
