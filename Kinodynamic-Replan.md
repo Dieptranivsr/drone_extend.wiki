@@ -5,3 +5,9 @@ graph LR
   bspline --> bspline_opt;
   traj_server --> geometric_controller;
 ```
+```mermaid
+graph LR
+  path_searching --> bspline;
+  bspline --> bspline_opt;
+  traj_server --> geometric_controller;
+```
