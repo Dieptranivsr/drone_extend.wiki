@@ -1,6 +1,7 @@
 Welcome to the drone_extend wiki!
 
 Check parameter:
+1. [simulation system](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/system.md)
 1. [sdf_map](#sdf_map)
 1. [plan_manage.cpp](https://github.com/Dieptranivsr/drone_extend/wiki/plan-manage-cplusplus)
 
