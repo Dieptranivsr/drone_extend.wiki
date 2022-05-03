@@ -4,7 +4,7 @@ Check parameter:
 1. [simulation system](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/system.md)
 1. [sdf_map](#sdf_map)
 1. [plan_manage.cpp](https://github.com/Dieptranivsr/drone_extend/wiki/plan-manage-cplusplus)
-
+1. [kino_replan](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/kino_replan.md)
 
 [sdf_map](#sdf_map)
 =======
