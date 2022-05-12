@@ -25,7 +25,7 @@ Check parameter:
 [fix_install_Fast_Planner](#fix_install_Fast_Planner)
 ==========================
 
-<img src="https://user-images.githubusercontent.com/69444682/168116363-5c41eac8-ed96-459d-8cd2-25faee709921.png" width="700">
+<img src="https://user-images.githubusercontent.com/69444682/168116363-5c41eac8-ed96-459d-8cd2-25faee709921.png" width="800">
 
 ```markdown
 |   Markdown   | Rendered HTML |
