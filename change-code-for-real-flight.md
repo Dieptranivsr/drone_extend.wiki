@@ -1,3 +1,9 @@
+* kino_replan
+```xml
+  <!-- global parameters -->
+  <arg name="max_vel" default="0.5" />
+  <arg name="max_acc" default="0.25" />
+```
 
 * kino_algorithm
 ```xml
