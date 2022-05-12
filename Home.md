@@ -8,7 +8,8 @@ Check parameter:
 1. [code](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/code.md)
 1. [sdf_map](#sdf_map)
 1. [plan_manage.cpp](https://github.com/Dieptranivsr/drone_extend/wiki/plan-manage-cplusplus)
-1. [fix_install_Fast_Planner](#)
+1. [fix_install_Fast_Planner](#fix_install_Fast_Planner)
+
 [sdf_map](#sdf_map)
 =======
 ```xml
@@ -23,7 +24,7 @@ Check parameter:
 
 [fix_install_Fast_Planner](#fix_install_Fast_Planner)
 
-<img src="https://user-images.githubusercontent.com/69444682/168115076-fcb61a64-f037-469e-8ef2-0420cc8a68bb.png" width="700">
+<img src="https://user-images.githubusercontent.com/69444682/168116363-5c41eac8-ed96-459d-8cd2-25faee709921.png" width="700">
 
 ```markdown
 |   Markdown   | Rendered HTML |
