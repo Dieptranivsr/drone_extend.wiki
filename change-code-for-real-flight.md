@@ -14,5 +14,11 @@
 
 * kinodynamic_astar.cpp
 ```c++
+int KinodynamicAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_v, Eigen::Vector3d start_a,
+                             Eigen::Vector3d end_pt, Eigen::Vector3d end_v, bool init, bool dynamic, double time_start)
+{
+    ...
     double res = 1 / 2.0, time_res = 1 / 4.0, time_res_init = 1 / 20.0;
+    ...
+}
 ```
