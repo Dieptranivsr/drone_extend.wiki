@@ -22,7 +22,8 @@ Check parameter:
 | `manager/control_points_distance` | `0.5` | `1` |
 
 [fix_install_Fast_Planner](#fix_install_Fast_Planner)
-<img src="https://user-images.githubusercontent.com/69444682/168115076-fcb61a64-f037-469e-8ef2-0420cc8a68bb.png" width="500">
+
+<img src="https://user-images.githubusercontent.com/69444682/168115076-fcb61a64-f037-469e-8ef2-0420cc8a68bb.png" width="700">
 
 ```markdown
 |   Markdown   | Rendered HTML |
