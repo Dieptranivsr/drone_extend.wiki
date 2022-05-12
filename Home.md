@@ -1,7 +1,7 @@
 Welcome to the drone_extend wiki!
 
 Check parameter:
-1. [change_code_to_real_flight](#change_code_to_real_flight)
+1. [change_code_for_real_flight](#change_code_for_real_flight)
 1. [drone_extend](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/md/drone_extend.md)
 1. [simulation system](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/md/system.md)
 1. [kino_replan](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/md/kino_replan.md)
