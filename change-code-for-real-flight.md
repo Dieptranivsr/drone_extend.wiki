@@ -20,5 +20,13 @@ int KinodynamicAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_v, 
     ...
     double res = 1 / 2.0, time_res = 1 / 4.0, time_res_init = 1 / 20.0;
     ...
+      for (double ax = -max_acc_; ax <= max_acc_ + 1e-3; ax += max_acc_ * res)
+        for (double ay = -max_acc_; ay <= max_acc_ + 1e-3; ay += max_acc_ * res)
+          for (double az = -max_acc_ / 4; az <= max_acc_ / 4 + 1e-3; az += max_acc_ * res / 4)
+          {
+            um << ax, ay, az;
+            inputs.push_back(um);
+          }
+    ...
 }
 ```
