@@ -6,14 +6,10 @@
     <param name="planner_node/planner" value="1" type="int"/> <!-- kino_plan = 1; topo_plan = 2 -->
 
     <!-- planning fsm -->
-    <param name="fsm/flight_type" value="$(arg flight_type)" type="int"/>
-    <param name="fsm/thresh_replan" value="1.5" type="double"/>
-    <param name="fsm/thresh_no_replan" value="2.0" type="double"/>
+    <param name="fsm/flight_type" value="$(arg flight_type)" type="int"/> <!-- target type - click_point in rviz / waypoints -->
+    <param name="fsm/thresh_replan" value="1.5" type="double"/> <!-- check end_pos near end -->
+    <param name="fsm/thresh_no_replan" value="2.0" type="double"/> <!-- check start_pos near start -->
 
-    <param name="sdf_map/resolution"      value="0.1" /> 
-    <param name="sdf_map/map_size_x"   value="$(arg map_size_x_)" /> 
-    <param name="sdf_map/map_size_y"   value="$(arg map_size_y_)" /> 
-    <param name="sdf_map/map_size_z"   value="$(arg map_size_z_)" /> 
     <param name="sdf_map/local_update_range_x"  value="5.5" /> 
     <param name="sdf_map/local_update_range_y"  value="5.5" /> 
     <param name="sdf_map/local_update_range_z"  value="4.5" /> 
