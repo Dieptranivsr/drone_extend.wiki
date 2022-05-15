@@ -69,7 +69,7 @@ bool FastPlannerManager::checkTrajCollision(double& distance) {
 ```
 
 * bspline_optimizer.cpp
-```
+```c++
 void BsplineOptimizer::calcDistanceCost(const vector<Eigen::Vector3d>& q, double& cost,
                                         vector<Eigen::Vector3d>& gradient) {
   cost = 0.0;
