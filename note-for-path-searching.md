@@ -11,7 +11,7 @@
     <param name="fsm/thresh_no_replan" value="2.0" type="double"/> <!-- check start_pos near start -->
 
     <param name="sdf_map/local_update_range_x"  value="5.5" /> 
-    <param name="sdf_map/local_update_range_y"  value="5.5" /> 
+    <param name="sdf_map/local_update_range_y"  value="5.5" /> <!-- local update range of sdf map -->
     <param name="sdf_map/local_update_range_z"  value="4.5" /> 
     <param name="sdf_map/obstacles_inflation"     value="0.099" /> 
     <param name="sdf_map/local_bound_inflate"    value="0.0"/>
