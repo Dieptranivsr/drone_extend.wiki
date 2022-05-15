@@ -3,7 +3,7 @@
   <!-- main node -->
   <node pkg="plan_manage" name="fast_planner_node" type="fast_planner_node" output="screen">
     <!-- replanning method -->
-    <param name="planner_node/planner" value="1" type="int"/>
+    <param name="planner_node/planner" value="1" type="int"/> <!-- kino_plan = 1; topo_plan = 2 -->
 
     <!-- planning fsm -->
     <param name="fsm/flight_type" value="$(arg flight_type)" type="int"/>
