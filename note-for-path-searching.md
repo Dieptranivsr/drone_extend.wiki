@@ -1,6 +1,6 @@
 Note:
  - parameter
- - feasibility: tends to lengthen the overall trajectory 
+ - feasibility: tends to lengthen the overall trajectory while pushing it far from obstacles
 
 * parameter
 ```xml
