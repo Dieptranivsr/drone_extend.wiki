@@ -7,9 +7,15 @@
 
 * kino_algorithm.launch
 ```xml
+  ...
   <!-- kinodynamic path searching -->
     <param name="search/max_tau" value="2" type="double"/>
     <param name="search/init_max_tau" value="3" type="double"/>
+  ...
+  <!-- trajectory optimization -->
+  ...
+    <param name="optimization/dist0" value="1.5" type="double"/>
+  ...
 ```
 
 * kinodynamic_astar.cpp
