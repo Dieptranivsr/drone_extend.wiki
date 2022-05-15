@@ -1,3 +1,7 @@
+Note:
+ - parameter
+ - feasibility: tends to lengthen the overall trajectory 
+
 * parameter
 ```xml
   <!-- main node -->
