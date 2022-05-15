@@ -21,7 +21,7 @@
     <!-- local fusion -->
     <param name="sdf_map/p_hit"  value="0.65"/>
     <param name="sdf_map/p_miss" value="0.35"/>
-    <param name="sdf_map/p_min"  value="0.12"/>
+    <param name="sdf_map/p_min"  value="0.12"/>  <!-- probability hit and miss -->
     <param name="sdf_map/p_max"  value="0.90"/>
     <param name="sdf_map/p_occ"  value="0.80"/>
     <param name="sdf_map/min_ray_length" value="0.5"/>
