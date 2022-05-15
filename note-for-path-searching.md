@@ -65,7 +65,7 @@ Note:
     <param name="optimization/dist0" value="0.4" type="double"/> <!-- BsplineOptimizer::calcDistanceCost(cost, gradient) -->
     ...
 
-    <param name="optimization/algorithm1" value="15" type="int"/>
+    <param name="optimization/algorithm1" value="15" type="int"/> <!-- use while doing optimization using NLopt slover -->
     <param name="optimization/algorithm2" value="11" type="int"/>
 
     <param name="optimization/max_iteration_num1" value="2" type="int"/>
