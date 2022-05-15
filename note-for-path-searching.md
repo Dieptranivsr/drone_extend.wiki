@@ -47,18 +47,17 @@ Note:
     <param name="manager/use_optimization" value="true" type="bool"/>
 
   <!-- kinodynamic path searching -->
-    <param name="search/max_tau" value="0.6" type="double"/>
+    <param name="search/max_tau" value="0.6" type="double"/>  <!-- search in open_set -->
     <param name="search/init_max_tau" value="0.8" type="double"/>
-    <param name="search/max_vel" value="$(arg max_vel)" type="double"/>
-    <param name="search/max_acc" value="$(arg max_acc)" type="double"/>
-    <param name="search/w_time" value="10.0" type="double"/>
-    <param name="search/horizon" value="7.0" type="double"/>
+    ...
+    <param name="search/w_time" value="10.0" type="double"/> <!-- mean d coefficient in J function -->
+    <param name="search/horizon" value="7.0" type="double"/> <!-- reach_horizon range -->
     <param name="search/lambda_heu" value="5.0" type="double"/>
-    <param name="search/resolution_astar" value="0.1" type="double"/>
+    <param name="search/resolution_astar" value="0.1" type="double"/> <!-- respectively with resolution of map -->
     <param name="search/time_resolution" value="0.8" type="double"/>
     <param name="search/margin" value="0.2" type="double"/>
     <param name="search/allocate_num" value="100000" type="int"/>
-    <param name="search/check_num" value="5" type="int"/>
+    <param name="search/check_num" value="5" type="int"/> <!-- check safety from cur_state (respectively with voxel unit) -->
 
   <!-- trajectory optimization -->
     <param name="optimization/lambda1" value="10.0" type="double"/>
