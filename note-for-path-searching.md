@@ -65,9 +65,8 @@ Note:
     <param name="optimization/lambda3" value="0.00001" type="double"/>
     <param name="optimization/lambda4" value="0.01" type="double"/>
     <param name="optimization/lambda7" value="100.0" type="double"/>
-    <param name="optimization/dist0" value="0.4" type="double"/>
-    <param name="optimization/max_vel" value="$(arg max_vel)" type="double"/>
-    <param name="optimization/max_acc" value="$(arg max_acc)" type="double"/>
+    <param name="optimization/dist0" value="0.4" type="double"/> <!-- BsplineOptimizer::calcDistanceCost(cost, gradient) -->
+    ...
 
     <param name="optimization/algorithm1" value="15" type="int"/>
     <param name="optimization/algorithm2" value="11" type="int"/>
