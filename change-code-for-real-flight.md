@@ -92,3 +92,114 @@ void BsplineOptimizer::calcDistanceCost(const vector<Eigen::Vector3d>& q, double
   }
 }
 ```
+
+* kino_replan_fsm.cpp
+```c++
+
+void KinoReplanFSM::execFSMCallback(const ros::TimerEvent& e) {
+  static int fsm_num = 0;
+  fsm_num++;
+  if (fsm_num == 100) {
+    printFSMExecState();
+    if (!have_odom_) cout << "no odom." << endl;
+    if (!trigger_) cout << "wait for goal." << endl;
+    fsm_num = 0;
+  }
+
+  switch (exec_state_) {
+    case INIT: {
+      if (!have_odom_) {
+        return;
+      }
+      if (!trigger_) {
+        return;
+      }
+      changeFSMExecState(WAIT_TARGET, "FSM");
+      break;
+    }
+
+    case WAIT_TARGET: {
+      if (!have_target_)
+        return;
+      else {
+        changeFSMExecState(GEN_NEW_TRAJ, "FSM");
+      }
+      break;
+    }
+
+    case GEN_NEW_TRAJ: {
+      start_pt_  = odom_pos_;
+      start_vel_ = odom_vel_;
+      start_acc_.setZero();
+
+      Eigen::Vector3d rot_x = odom_orient_.toRotationMatrix().block(0, 0, 3, 1);
+      start_yaw_(0)         = atan2(rot_x(1), rot_x(0));
+      start_yaw_(1) = start_yaw_(2) = 0.0;
+
+      bool success = callKinodynamicReplan();
+      if (success) {
+        changeFSMExecState(EXEC_TRAJ, "FSM");
+      } else {
+        // have_target_ = false;
+        // changeFSMExecState(WAIT_TARGET, "FSM");
+        changeFSMExecState(GEN_NEW_TRAJ, "FSM");
+      }
+      break;
+    }
+
+    case EXEC_TRAJ: {
+      /* determine if need to replan */
+      LocalTrajData* info     = &planner_manager_->local_data_;
+      ros::Time      time_now = ros::Time::now();
+      double         t_cur    = (time_now - info->start_time_).toSec();
+      t_cur                   = min(info->duration_, t_cur);
+
+      Eigen::Vector3d pos = info->position_traj_.evaluateDeBoorT(t_cur);
+
+      /* && (end_pt_ - pos).norm() < 0.5 */
+      if (t_cur > info->duration_ - 1e-2) {
+        have_target_ = false;
+        changeFSMExecState(WAIT_TARGET, "FSM");
+        return;
+
+      } else if ((end_pt_ - pos).norm() < no_replan_thresh_) {
+        // cout << "near end" << endl;
+        return;
+
+      } else if ((info->start_pos_ - pos).norm() < replan_thresh_) {
+        // cout << "near start" << endl;
+        return;
+
+      } else {
+        changeFSMExecState(REPLAN_TRAJ, "FSM");
+      }
+      break;
+    }
+
+    case REPLAN_TRAJ: {
+      LocalTrajData* info     = &planner_manager_->local_data_;
+      ros::Time      time_now = ros::Time::now();
+      double         t_cur    = (time_now - info->start_time_).toSec();
+
+      start_pt_  = info->position_traj_.evaluateDeBoorT(t_cur);
+      start_vel_ = info->velocity_traj_.evaluateDeBoorT(t_cur);
+      start_acc_ = info->acceleration_traj_.evaluateDeBoorT(t_cur);
+
+      start_yaw_(0) = info->yaw_traj_.evaluateDeBoorT(t_cur)[0];
+      start_yaw_(1) = info->yawdot_traj_.evaluateDeBoorT(t_cur)[0];
+      start_yaw_(2) = info->yawdotdot_traj_.evaluateDeBoorT(t_cur)[0];
+
+      std_msgs::Empty replan_msg;
+      replan_pub_.publish(replan_msg);
+
+      bool success = callKinodynamicReplan();
+      if (success) {
+        changeFSMExecState(EXEC_TRAJ, "FSM");
+      } else {
+        changeFSMExecState(GEN_NEW_TRAJ, "FSM");
+      }
+      break;
+    }
+  }
+}
+```
