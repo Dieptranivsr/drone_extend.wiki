@@ -1,6 +1,7 @@
 Note:
 > - [x] parameter
 > - [x] feasibility: tends to lengthen the overall trajectory while pushing it far from obstacles
+> - [ ] show cost_function value => type of algorithm Nplot  
 
 * parameter
 ```xml
