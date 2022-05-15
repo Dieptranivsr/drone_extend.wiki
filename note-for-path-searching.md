@@ -17,19 +17,7 @@
     <param name="sdf_map/local_bound_inflate"    value="0.0"/>
     <param name="sdf_map/local_map_margin" value="50"/>
     <param name="sdf_map/ground_height"        value="-1.0"/> <!-- ground height -->
-    <!-- camera parameter -->
-    <param name="sdf_map/cx" value="$(arg cx)"/>
-    <param name="sdf_map/cy" value="$(arg cy)"/>
-    <param name="sdf_map/fx" value="$(arg fx)"/>
-    <param name="sdf_map/fy" value="$(arg fy)"/>
-    <!-- depth filter -->
-    <param name="sdf_map/use_depth_filter" value="true"/>
-    <param name="sdf_map/depth_filter_tolerance" value="0.15"/>
-    <param name="sdf_map/depth_filter_maxdist"   value="5.0"/>
-    <param name="sdf_map/depth_filter_mindist"   value="0.2"/>
-    <param name="sdf_map/depth_filter_margin"    value="2"/>
-    <param name="sdf_map/k_depth_scaling_factor" value="1000.0"/>
-    <param name="sdf_map/skip_pixel" value="2"/>
+    ...
     <!-- local fusion -->
     <param name="sdf_map/p_hit"  value="0.65"/>
     <param name="sdf_map/p_miss" value="0.35"/>
