@@ -37,13 +37,9 @@
 
   <!-- planner manager -->
     ...
-    <param name="manager/max_jerk" value="4" type="double"/>
-    <param name="manager/dynamic_environment" value="0" type="int"/>
-    <param name="manager/control_points_distance" value="0.5" type="double"/> 
-
-    <param name="manager/use_geometric_path" value="false" type="bool"/>
+    <param name="manager/control_points_distance" value="0.5" type="double"/> <!-- control points distance -->
+    ...
     <param name="manager/use_kinodynamic_path" value="true" type="bool"/>
-    <param name="manager/use_topo_path" value="false" type="bool"/>
     <param name="manager/use_optimization" value="true" type="bool"/>
 
   <!-- kinodynamic path searching -->
