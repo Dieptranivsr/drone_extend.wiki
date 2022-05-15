@@ -70,12 +70,12 @@
     <param name="optimization/algorithm2" value="11" type="int"/>
 
     <param name="optimization/max_iteration_num1" value="2" type="int"/>
-    <param name="optimization/max_iteration_num2" value="300" type="int"/>
+    <param name="optimization/max_iteration_num2" value="300" type="int"/> <!-- only use this param -->
     <param name="optimization/max_iteration_num3" value="200" type="int"/>
     <param name="optimization/max_iteration_num4" value="200" type="int"/>
 
     <param name="optimization/max_iteration_time1" value="0.0001" type="double"/>
-    <param name="optimization/max_iteration_time2" value="0.005" type="double"/>
+    <param name="optimization/max_iteration_time2" value="0.005" type="double"/> <!-- only use this param -->
     <param name="optimization/max_iteration_time3" value="0.003" type="double"/>
     <param name="optimization/max_iteration_time4" value="0.003" type="double"/>
 
