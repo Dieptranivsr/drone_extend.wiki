@@ -50,7 +50,7 @@ Note:
     <param name="search/max_tau" value="0.6" type="double"/>  <!-- search in open_set -->
     <param name="search/init_max_tau" value="0.8" type="double"/>
     ...
-    <param name="search/w_time" value="10.0" type="double"/> <!-- mean d coefficient in J function -->
+    <param name="search/w_time" value="10.0" type="double"/> <!-- d coefficient in J function -->
     <param name="search/horizon" value="7.0" type="double"/> <!-- reach_horizon range -->
     <param name="search/lambda_heu" value="5.0" type="double"/>
     <param name="search/resolution_astar" value="0.1" type="double"/> <!-- respectively with resolution of map -->
