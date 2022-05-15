@@ -59,12 +59,12 @@ Note:
     <param name="search/allocate_num" value="100000" type="int"/>
     <param name="search/check_num" value="5" type="int"/> <!-- check safety from cur_state (respectively with voxel unit) -->
 
-  <!-- trajectory optimization -->
-    <param name="optimization/lambda1" value="10.0" type="double"/>
-    <param name="optimization/lambda2" value="5.0" type="double"/>
-    <param name="optimization/lambda3" value="0.00001" type="double"/>
-    <param name="optimization/lambda4" value="0.01" type="double"/>
-    <param name="optimization/lambda7" value="100.0" type="double"/>
+  <!-- trajectory optimization --> <!-- lambda coefficient for gradient -->
+    <param name="optimization/lambda1" value="10.0" type="double"/> <!-- SMOOTHNESS -->
+    <param name="optimization/lambda2" value="5.0" type="double"/> <!-- DISTANCE -->
+    <param name="optimization/lambda3" value="0.00001" type="double"/> <!-- FEASIBILITY -->
+    <param name="optimization/lambda4" value="0.01" type="double"/> <!-- ENDPOINT -->
+    <param name="optimization/lambda7" value="100.0" type="double"/> <!-- WAYPOINTS -->
     <param name="optimization/dist0" value="0.4" type="double"/> <!-- BsplineOptimizer::calcDistanceCost(cost, gradient) -->
     ...
 
