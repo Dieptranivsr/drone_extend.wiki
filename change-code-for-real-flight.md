@@ -67,3 +67,28 @@ bool FastPlannerManager::checkTrajCollision(double& distance) {
   return true;
 }
 ```
+
+* bspline_optimizer.cpp
+```
+void BsplineOptimizer::calcDistanceCost(const vector<Eigen::Vector3d>& q, double& cost,
+                                        vector<Eigen::Vector3d>& gradient) {
+  cost = 0.0;
+  Eigen::Vector3d zero(0, 0, 0);
+  std::fill(gradient.begin(), gradient.end(), zero);
+
+  double          dist;
+  Eigen::Vector3d dist_grad, g_zero(0, 0, 0);
+
+  int end_idx = (cost_function_ & ENDPOINT) ? q.size() : q.size() - order_;
+
+  for (int i = order_; i < end_idx; i++) {
+    edt_environment_->evaluateEDTWithGrad(q[i], -1.0, dist, dist_grad);
+    if (dist_grad.norm() > 1e-4) dist_grad.normalize();
+
+    if (dist < dist0_) {
+      cost += pow(dist - dist0_, 2);
+      gradient[i] += 2.0 * (dist - dist0_) * dist_grad;
+    }
+  }
+}
+```
