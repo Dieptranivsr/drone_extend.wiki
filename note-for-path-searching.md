@@ -34,10 +34,7 @@ Note:
     <param name="sdf_map/esdf_slice_height" value="0.3"/> <!-- esdf slice height -->
     <param name="sdf_map/visualization_truncate_height"   value="2.49"/> <!-- visualization truncate height -->
     <param name="sdf_map/virtual_ceil_height"   value="2.5"/> <!-- virtual ceil height -->
-    <param name="sdf_map/show_occ_time"  value="false"/>
-    <param name="sdf_map/show_esdf_time" value="false"/>
-    <param name="sdf_map/pose_type"     value="1"/>  
-    <param name="sdf_map/frame_id"      value="world"/>
+    ...
 
   <!-- planner manager -->
     ...
