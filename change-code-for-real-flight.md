@@ -30,3 +30,34 @@ int KinodynamicAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_v, 
     ...
 }
 ```
+
+* planner_manager.cpp
+```c++
+bool FastPlannerManager::checkTrajCollision(double& distance) {
+
+  double t_now = (ros::Time::now() - local_data_.start_time_).toSec();
+
+  double tm, tmp;
+  local_data_.position_traj_.getTimeSpan(tm, tmp);
+  Eigen::Vector3d cur_pt = local_data_.position_traj_.evaluateDeBoor(tm + t_now);
+
+  double          radius = 0.0;
+  Eigen::Vector3d fut_pt;
+  double          fut_t = 0.02;
+
+  while (radius < 6.0 && t_now + fut_t < local_data_.duration_) {
+    fut_pt = local_data_.position_traj_.evaluateDeBoor(tm + t_now + fut_t);
+
+    double dist = edt_environment_->evaluateCoarseEDT(fut_pt, -1.0);
+    if (dist < 1.5) {
+      distance = radius;
+      return false;
+    }
+
+    radius = (fut_pt - cur_pt).norm();
+    fut_t += 0.02;
+  }
+
+  return true;
+}
+```
