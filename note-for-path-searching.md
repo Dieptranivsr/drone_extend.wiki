@@ -1,7 +1,7 @@
 Note:
 > - [x] parameter
 > - [x] feasibility: tends to lengthen the overall trajectory while pushing it far from obstacles
-> - [ ] show cost_function value => type of algorithm Nplot  
+> - [ ] show cost_function value => type of algorithm Nplot  [Local gradient-based optimization](https://github.com/stevengj/nlopt/blob/master/doc/docs/NLopt_Algorithms.md#local-gradient-based-optimization)
 
 * parameter
 ```xml
