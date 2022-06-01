@@ -3,6 +3,7 @@ Welcome to the drone_extend wiki!
 Check parameter:
 1. [change_code_for_real_flight](https://github.com/Dieptranivsr/drone_extend/wiki/change-code-for-real-flight)
 1. [How to build programming from souce code](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/How%20to%20build%20from%20source%20code.md)
+1. [How to release source code to Github](https://github.com/Dieptranivsr/drone_extend/wiki/How-to-release-source-code-to-Github)
 1. [Show visible ESDF Map](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/Show%20Visible%20ESDF%20Map.md)
 1. [note](https://github.com/Dieptranivsr/drone_extend/wiki/note-for-path-searching)
 1. [drone_extend](https://github.com/Dieptranivsr/drone_extend/blob/main/sp_code/md/drone_extend.md)
